@@ -1,0 +1,139 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-image:linear-gradient(to top, rgb(242, 244, 247), rgb(248, 212, 172), rgb(249, 216, 145));
+    background-repeat: no-repeat;
+    /* margin-left: 2em;
+    margin-right: 2em; */
+    box-shadow: 5px 5px 5px;
+}
+header{
+    background-color: rgb(241, 176, 139);
+    text-align: center;
+    color: brown;
+}
+h1{
+    font-size: 4em;
+}
+h2{
+    color: brown;
+    background-color: rgb(250, 235, 206);
+    font-size: 2em;
+    text-align: center;
+}
+nav{
+    border: 3px solid brown;
+    font-weight: bold;
+    font-size: 1.5em;
+    box-shadow: 3px 3px 3px;
+}
+nav a{
+    margin: 5em;
+    text-decoration: none;
+    color: brown;
+}
+nav a:hover{
+    color: green;
+}
+#div1{
+    font-size: 1.5em;
+    margin-right: 2em;
+}
+#div2{
+    text-align: center;
+    font-size: 1.5em;
+    margin-right: 2em;
+}
+#div3{
+    margin-left: 1.5em;
+    margin-right: 2em;
+    font-size: 1.5em;
+}
+#div4{
+    display: flex;
+}
+legend{
+    font-size: 2em;
+    color: brown;
+}
+fieldset{
+    padding: 2em;
+}
+main{
+    text-align: center;
+    display: flex;
+}
+#wrapper{
+    background-color: rgb(250, 235, 206);
+}
+#nataraja{
+    height: 100px;
+    width: 100px;
+}
+.mainpic{
+    margin: 1em;
+    width: 400px;
+}
+footer{
+    width: 100%;
+    grid-area: f;
+    font-style: italic;
+    font-size: .8em;
+    background-color: rgb(241, 176, 139);
+    color: brown;
+    padding: .5em;
+    text-align: center;
+}
+.link{
+    text-decoration: none;
+    border: 2px solid grey;
+    color: brown;
+    background-color: rgb(250, 235, 206);
+}
+.bold{
+    margin-left: 2em;
+    text-align: center;
+    width: 350px;
+    font-weight: bolder;
+    font-size: 0.8em;
+}
+caption{
+    font-size: 1em;
+    background-color: rgb(136, 88, 88);
+    border: 2px solid black;
+}
+table,tr,th,td{
+    margin-top: 1em;
+    margin-bottom: 1em;
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+tr:first-child{
+    background-color: rgb(233, 153, 104);
+}
+.names{
+    background-color: rgb(245, 153, 78);
+}
+button{
+    color: white;
+    background-color: brown;
+    border: 2px solid grey;
+    padding: 4px;
+}
+td{
+    background-color: rgb(247, 212, 170);
+}
+@media(max-width:1024px){
+    #div4{
+        display: block;
+    }
+    main{
+        display: block;
+    }
+    nav a{
+        display: block;
+        margin: 0;
+    }
+}

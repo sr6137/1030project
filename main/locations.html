@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> locations Nritya academy</title>
+    <link rel="stylesheet" href="../styles/projectStyles.css">
+    <link rel="icon" href="../images/favicon-16x16.png" type="image/x-icon">
+</head>
+<body>
+    <div id="wrapper">
+    <header>
+        <h1>Branches of Academy</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>&nbsp;&nbsp;
+        <a href="faculty.html">Faculty</a>&nbsp;&nbsp;
+        <a href="dances.html">Dance Types</a>&nbsp;&nbsp;
+        <a href="about.html">About</a>
+    </nav>
+    <main>
+        <div id="div4">
+            <div id="div1">
+                <img class="mainpic" src="../images/dancemain.jpg" alt="l">
+                <p>Learn your favourite dance form with your favourite instructors<br>Click to choose instructors</p>
+                <a class="link" href="faculty.html">Click here</a>  
+            </div> 
+            <div id="div2">
+                <p>We are open at five locations in India and Canada</p>
+                <h2>All Locations</h2>
+                <ul>
+                    <li>45 Connaught Place, Delhi, India 110001</li>
+                    <li>18 Hauz Khas Village, Delhi, India 110016</li>
+                    <li>278 Granville St, Vancouver, BC V6C 1S4</li>
+                    <li>901 Main St, Vancouver, BC V6A 2W1</li>
+                    <li>133 Bloor St W, Toronto, ON M5S 1R1</li>
+                </ul>
+                <p>Nritya Academy is proud to offer world-class training in Bharatanatyam and Kuchipudi across multiple locations. Our studios are designed to provide a comfortable and inspiring learning environment for students of all levels.</p>
+            </div>
+        </div>
+        <div id="div3">
+            <form>
+                <fieldset>
+                <legend>Apply Now</legend>
+                <label for="fullname">Full Name:</label>
+                <input type="text" name="fullname" id="fullname" required><br><br>
+                <label for="email">Email Address:</label>
+                <input type="email" name="email" id="email" required><br><br>
+                
+                <label>Choose the dance type you want to apply for:</label>
+                <select>
+                    <option>Bharatnatyam</option>
+                    <option>Kuchipudi</option>
+                </select><br><br>
+                <button type="button" onclick="submission()">Apply Now</button>&nbsp;
+                <button type="reset" onclick="reset()">Reset</button>
+                </fieldset>
+            </form>
+        </div>
+    </main>
+    <script>
+        function submission(){
+            let fullname = document.getElementById("fullname").value;
+            let msg = "Form is submitted for "+ fullname +". You will recieve an e-mail shortly.";
+            alert(msg);
+        }
+    </script>
+    <footer>
+        <p>Created by Sheetal &copy; 2025 copyright</p>
+    </footer>
+    </div>
+</body>
+</html>

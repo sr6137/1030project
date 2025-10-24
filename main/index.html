@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nritya Academy</title>
+    <link rel="Stylesheet" href="../styles/projectStyles.css">
+    <link rel="icon" href="../images/favicon-16x16.png" type="image/x-icon">
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <h1>Nritya Academy</h1>
+        </header>
+        <nav>
+            <a href="about.html">About</a>&nbsp;&nbsp;
+            <a href="faculty.html">Faculty</a>&nbsp;&nbsp;
+            <a href="dances.html">Dance Types</a>&nbsp;&nbsp;
+            <a href="locations.html">Locations</a>
+        </nav>
+        <main>
+            <div id="div4">
+                <div id="div1">
+                    <img class="mainpic" src="../images/dancemain.jpg" alt="Dancing girl">
+                    <p>Learn your favourite dance form with your favourite instructors<br>Click to choose instructors</p>
+                    <a class="link" href="faculty.html">Click here</a> 
+                    <p>To know more Contact here:</p>
+                    <a href="mailto:sheetal.nritya.ca">E-mail us</a><br>
+                    <a href="tel:+16723777914">Call us</a> 
+                </div> 
+                <div id="div2">
+                    <h2>History</h2>
+                    <img id="nataraja" src="../images/nataraja.jpg" alt="image of nataraja">
+                    <p>Nataraja: The depiction of lord Shiva which shows the angry form of lord shiva dancing.
+                    </p>
+                    <a class="link" href="about.html">Click here</a>
+                </div>
+            </div>
+            <div id="div3">
+                <form>
+                    <fieldset>
+                    <legend>Apply Now</legend>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" name="fullname" id="fullname" required><br><br>
+                    <label for="email">Email Address:</label>
+                    <input type="email" name="email" id="email" required><br><br>
+                    
+                    <label>Choose the dance type you want to apply for:</label>
+                    <select>
+                        <option>Bharatnatyam</option>
+                        <option>Kuchipudi</option>
+                    </select><br><br>
+                    <button type="button" onclick="submission()">Apply Now</button>&nbsp;
+                    <button type="reset" onclick="reset()">Reset</button>
+                    </fieldset>
+                </form>
+            </div>
+        </main>
+        <script>
+            function submission(){
+                let fullname = document.getElementById("fullname").value;
+                let msg = "Form is submitted for "+ fullname +". You will recieve an e-mail shortly.";
+                alert(msg);
+            }
+        </script>
+        <footer>
+            <p>Created by Sheetal &copy; 2025 copyright</p>
+        </footer>
+    </div>
+</body>
+</html>

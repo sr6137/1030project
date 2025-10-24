@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Nritya Academy</title>
+    <link rel="Stylesheet" href="../styles/projectStyles.css">
+    <link rel="icon" href="../images/favicon-16x16.png" type="image/x-icon">
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <h1>Faculty List</h1>
+        </header>
+        <nav>
+            <a href="index.html">Home</a>&nbsp;&nbsp;
+            <a href="about.html">About</a>&nbsp;&nbsp;
+            <a href="dances.html">Dance Types</a>&nbsp;&nbsp;
+            <a href="locations.html">Locations</a>
+        </nav>
+        <main>
+            <div id="div4">
+                <div id="div1">
+                    <img class="mainpic" src="../images/dancemain.jpg" alt="Dancing girl">
+                    <p>Learn your favourite dance form with your favourite instructors<br>Click to choose instructors</p>
+                    <a class="link" href="faculty.html">Click here</a> 
+                    <p>To know more Contact here:</p>
+                    <a href="mailto:sheetal.nritya.ca">E-mail us</a><br>
+                    <a href="tel:+16723777914">Call us</a> 
+                </div> 
+                <div id="div2">
+                    <table>
+                        <caption>Faculty List</caption>
+                        <tr>
+                            <th>Names</th>
+                            <th>Type</th>
+                            <th>Location at</th>
+                            <th>E-mail</th>
+                        </tr>
+                        <tr>
+                            <th class="names">Ananya Srinivasan</th>
+                            <td>Bharatnatyam</td>
+                            <td>901 Main St, Vancouver</td>
+                            <td><a href="mailto:ananyas.nritya.ca">ananyas.nritya.ca</a></td>
+                        </tr>
+                        <tr>
+                            <th class="names">Radhika Desai</th>
+                            <td>Bharatnatyam</td>
+                            <td>45 Connaught Place, Delhi</td>
+                            <td><a href="mailto:rdesai.nritya.ca">rdesai.nritya.ca</a></td>
+                        </tr>
+                        <tr>
+                            <th class="names">Ravi Chandra</th>
+                            <td>kuchipudi</td>
+                            <td>133 Bloor St W, Toronto</td>
+                            <td><a href="mailto:rChandra.nritya.ca">rChandra.nritya.ca</a></td>
+                        </tr>
+                        <tr>
+                            <th class="names">Roshni Sharma</th>
+                            <td>kuchipudi</td>
+                            <td>901 Main St, Vancouver</td>
+                            <td><a href="mailto:sharmar.nritya.ca">sharmar.nritya.ca</a></td>
+                        </tr>
+                        <tr>
+                            <th class="names">Priya Reddy</th>
+                            <td>Bharatnatyam</td>
+                            <td>18 Hauz Khas Village, Delhi</td>
+                            <td><a href="mailto:reddyp.nritya.ca">reddyp.nritya.ca</a></td>
+                        </tr>
+                        <tr>
+                            <th class="names">Arvind Kumar</th>
+                            <td>Bharatnatyam, Kuchipudi</td>
+                            <td>278 Granville St, Vancouver</td>
+                            <td><a href="mailto:arvindkumar.nritya.ca">arvindkumar.nritya.ca</a></td>
+                        </tr>
+                    </table>
+                    <p>Our esteemed faculty at Nritya Academy specializes in Bharatanatyam and Kuchipudi, bringing years of experience and dedication. Passionate about preserving tradition, they provide expert training and mentorship. Students are kindly requested not to spam faculty with unnecessary emails.</p>
+                </div>
+            </div>
+            <div id="div3">
+                <form>
+                    <fieldset>
+                    <legend>Apply Now</legend>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" name="fullname" id="fullname" required><br><br>
+                    <label for="email">Email Address:</label>
+                    <input type="email" name="email" id="email" required><br><br>
+                    
+                    <label>Choose the dance type you want to apply for:</label>
+                    <select>
+                        <option>Bharatnatyam</option>
+                        <option>Kuchipudi</option>
+                    </select><br><br>
+                    <button type="button" onclick="submission()">Apply Now</button>&nbsp;
+                    <button type="reset" onclick="reset()">Reset</button>
+                    </fieldset>
+                </form>
+            </div>
+        </main>
+        <script>
+            function submission(){
+                let fullname = document.getElementById("fullname").value;
+                let msg = "Form is submitted for "+ fullname +". You will recieve an e-mail shortly.";
+                alert(msg);
+            }
+        </script>
+        <footer>
+            <p>Created by Sheetal &copy; 2025 copyright</p>
+        </footer>
+    </div>
+</body>
+</html>

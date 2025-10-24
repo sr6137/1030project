@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types nritya academy</title>
+    <link rel="stylesheet" href="../styles/projectStyles.css">
+    <link rel="icon" href="../images/favicon-16x16.png" type="image/x-icon">
+</head>
+<body>
+    <div id="wrapper">
+    <header>
+        <h1>Types of Dances</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>&nbsp;&nbsp;
+        <a href="faculty.html">Faculty</a>&nbsp;&nbsp;
+        <a href="about.html">About</a>&nbsp;&nbsp;
+        <a href="locations.html">Locations</a>
+    </nav>
+    <main>
+        <div id="div4">
+            <div id="div1">
+                <img class="mainpic" src="../images/bharatnatyam.jpg" alt="bharatnatyam">
+                <p class="bold">Bharatanatyam, from Tamil Nadu, features dancers in vibrant silk sarees with pleats, traditional jewelry, expressive makeup, ghungroos (ankle bells), and a decorative headpiece. It blends rhythmic footwork, graceful movements, and spiritual storytelling.</p>
+            </div> 
+            <div id="div2">
+                <img class="mainpic" src="../images/kucchipudi.jpg" alt="kucchipudi"><br>
+                <p class="bold">Kuchipudi, from Andhra Pradesh, features dancers in lightweight silk costumes with pleats, traditional temple jewelry, expressive makeup, and ghungroos (ankle bells). Known for its fluid movements and dramatic storytelling, it blends dance and theatrical elements.</p>
+            </div>
+        </div>    
+        <div id="div3">
+            <form>
+                <fieldset>
+                <legend>Apply Now</legend>
+                <label for="fullname">Full Name:</label>
+                <input type="text" name="fullname" id="fullname" required><br><br>
+                <label for="email">Email Address:</label>
+                <input type="email" name="email" id="email" required><br><br>
+                
+                <label>Choose the dance type you want to apply for:</label>
+                <select>
+                    <option>Bharatnatyam</option>
+                    <option>Kuchipudi</option>
+                </select><br><br>
+                <button type="button" onclick="submission()">Apply Now</button>&nbsp;
+                <button type="reset" onclick="reset()">Reset</button>
+                </fieldset>
+            </form>
+        </div>
+    </main>
+    <script>
+        function submission(){
+            let fullname = document.getElementById("fullname").value;
+            let msg = "Form is submitted for "+ fullname +". You will recieve an e-mail shortly.";
+            alert(msg);
+        }
+    </script>
+    <footer>
+        <p>Created by Sheetal &copy; 2025 copyright</p>
+    </footer>
+    </div>
+</body>
+</html>
